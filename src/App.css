@@ -1,0 +1,67 @@
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.app-container {
+  display: flex;
+  justify-content: center;  
+  align-items: center;     
+  height: 100vh;             padding: 20px;
+  background-color: lightgray; }
+
+.content-container {border: 2px solid black;
+  background:azure;
+  padding: 40px;
+  border-radius: 15px;
+  width: 500px;
+  max-width: 90%;   text-align: center; }
+
+
+.good { background: green; }
+.moderate { background: yellow; }
+.unhealthy-sensitive { background: orange; }
+.unhealthy { background: red; }
+.very-unhealthy { background: purple; }
+.hazardous { background: darkred; }
+
+
+.aqi-info {border: 2px solid black;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  color: black;
+}
+
+
+input, button {
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 8px;
+}
+
+input {
+  width: 80%;
+  margin-bottom: 20px;
+}
+
+button {
+  background: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 20px; 
+  margin-bottom: 50px;
+}
+
+button:hover {
+  background: darkblue;
+}
+
+
+h1 { font-size: 1.8rem; margin-bottom: 20px; }
+h2 { font-size: 1.6rem; }
